@@ -24,13 +24,13 @@ dependencies = [
     "wireviz>=0.3.3",
     "Pillow>=10.0.0",
     "ezdxf>=1.4.3",
-    "pytest>=9.0.1",
+    "pytest>=9.0.3",
     "pytest-cov>=7.0.0",
 ]
 
 [project.optional-dependencies]
 dev = [
-    "pytest>=7.4.0",
+    "pytest>=9.0.3",
     "pytest-cov>=4.1.0",
     "mypy>=1.6.0",
     "ruff>=0.1.0",
